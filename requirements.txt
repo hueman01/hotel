@@ -1,0 +1,6 @@
+django
+mysql-connector-python
+pillow
+openpyxl
+reportlab
+matplotlib
